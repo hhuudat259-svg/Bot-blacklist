@@ -1,0 +1,12 @@
+{
+  "name": "telegram-blacklist-bot-vercel",
+  "version": "1.0.0",
+  "description": "Telegram Blacklist Bot running on Vercel Serverless with Redis",
+  "main": "api/index.py",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "deploy": "vercel"
+  }
+}
